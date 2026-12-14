@@ -434,6 +434,7 @@ GameObject:
   m_Component:
   - component: {fileID: 362207481}
   - component: {fileID: 362207482}
+  - component: {fileID: 362207483}
   m_Layer: 0
   m_Name: Game Manager
   m_TagString: Untagged
@@ -468,6 +469,23 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d310f35e8fab99d4e90fcc2691381e1e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  ground: {fileID: 949290546}
+  gameTime: 10
+--- !u!114 &362207483
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 362207480}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3687743c2e56dc247bd2606ab7aac957, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  powerupPrefab: {fileID: 5078534023149978713, guid: cedb333c6982596409d6e7fa24d3d840, type: 3}
+  obstaclePrefab: {fileID: 8192556364052305126, guid: 8061451b4c27c244f9b79cbbe9b72f31, type: 3}
+  spawnCycle: 0.5
 --- !u!1 &949290545
 GameObject:
   m_ObjectHideFlags: 0
@@ -861,3 +879,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e8e87dc3965edf0408522eddd5c7036a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  manager: {fileID: 362207482}
+  normalMat: {fileID: 2100000, guid: dc696444f7cf032469099617451faa61, type: 2}
+  phasedMat: {fileID: 2100000, guid: 67d24cf9019886246babf1a1b0ec936f, type: 2}
+  bounds: 3
+  strafeSpeed: 4
+  phaseCooldown: 2

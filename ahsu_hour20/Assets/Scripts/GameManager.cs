@@ -8,7 +8,10 @@ public class GameManager : MonoBehaviour
     public TextureScroller ground;
     public float gameTime = 10;
 
-    // Start is called before the first frame update
+    float totalTimeElapsed = 0;
+    bool isGameOver = false;
+    
+
     void Start()
     {
         
@@ -57,11 +60,17 @@ public class GameManager : MonoBehaviour
     {
         if(!isGameOver)
         {
-            Rect boxRect = new Rect(Screen.width/2 - 50, Screen.height - 100, 100, 50);
+            Rect boxRect = new Rect(Screen.width/3 - 50, Screen.height - 100, 100, 50);
             GUI.Box(boxRect, "Time Remaining");
             
-            Rect labelRect = new Rect(Screen.width / 2 - 10, Screen.height - 80, 20, 40);
+            Rect labelRect = new Rect(Screen.width / 3 - 10, Screen.height - 80, 20, 40);
             GUI.Label(labelRect, ((int)gameTime).ToString());
+
+            Rect newRect = new Rect((Screen.width/3)*2 - 50, Screen.height - 100, 100, 50);
+            GUI.Box(newRect, "Time elapsed");
+            
+            Rect timeRect = new Rect((Screen.width/3)*2 - 10, Screen.height - 80, 20, 40);
+            GUI.Label(timeRect, ((int)totalTimeElapsed).ToString());
         }
 
         else
